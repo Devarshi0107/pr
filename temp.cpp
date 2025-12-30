@@ -7,5 +7,6 @@ int main(){
     cout<<"how many no do u wnat to enter :  "<<endl;
     cin>>t;
     vector<int>org;
+    int limit = 10;
     vector<int>single;
 }
